@@ -2,6 +2,11 @@
 
 In the led world, building your own lamp is basically a right of passage - So who was I to buck the trend!
 My initial intention was to take a conventional lamp and add some bling but it's starting to evolve into something being built from the ground up.
+I'm looking to build a lamp with the following features:
+* programmed light pattern with optional auto cycle
+* programmed light patterns responsive to music
+* wifi enabled with web socket controls
+* Google home enabled
 
 I decided my starting point would be this:
 
@@ -28,7 +33,22 @@ The circuit diagram for the electronics inside the control box is provided below
 
 ![Circuit diagram](https://lh3.googleusercontent.com/pw/ACtC-3cgfE3ZX3jgK4m7hAlsZs_F2zLouMUTcMQIist_Urlh2XGVutMlH1hw-3qgfFAjk2s_20XOrINdSXK_L0AR-pm4U5SRSrns0vToyq3i-k5CiTWJGhiZnKU4sUkg9XDV0Gs5_Fr3K4aAtGMzduoznZjdng=w457-h651-no?authuser=0)
 
-For a lamp, the circuitry looks a bit of an over kill but I'm looking to incorporate a mic so that I can get the lamp's leds to respond to sound. In the past I've used a max4466 mic courtesy of [Dave](https://www.youtube.com/watch?v=OStljy_sUVg&t=0s) who first introduced me to the wonders of audio spectrum analysis using Fast Fourier Transform (FFT). However [Scott Marley](https://www.youtube.com/watch?v=9PEjvFkdpIE&t=401s) has now drawn my attention to the INMP441 digital microphone which accounts for the extra wiring. I'm assured the extra effort is worth it but we'll just have to wait and see. There is a whole bunch of other stuff crammed into the control box which I've skipped but things such as the ESP32 board, the SN74HCT245N stepper etc are all covered in my previous project 
+For a lamp, the circuitry looks a bit of an over kill but I'm looking to incorporate a mic so that I can get the lamp's leds to respond to sound. In the past I've used a max4466 mic courtesy of [Dave](https://www.youtube.com/watch?v=OStljy_sUVg&t=0s) who first introduced me to the wonders of audio spectrum analysis using Fast Fourier Transform (FFT). However [Scott Marley](https://www.youtube.com/watch?v=9PEjvFkdpIE&t=401s) has now drawn my attention to the INMP441 digital microphone which accounts for the extra wiring. I'm assured the extra effort is worth it but we'll just have to wait and see. 
+
+At this stage, I think I should mention how I intend to power the lamp. There are metal power cages out that promise to light up an entire village but we are trying to build something aesthetic so the block adaptor seems the better candidate
+
+![Power](https://lh3.googleusercontent.com/pw/ACtC-3cg8C_8ripXsX_DxDYsja9R6OCKXR5UAertHhCJMFLJwsTvsWxezI3h0XQ-JZtrK1ByyHVPI3v3Yid0qYxKYuco-7ZO9QpNcewj5Ikl2zWhFQ1PpP_gr6uLLKY96JKha4aLnjYTY1SBAHu0xDBIhWvfAQ=w616-h248-no?authuser=0)
+
+I've gone for a 5v 6amp output which seems to be the highest power for an adaptor of this style. So lets see if it is enough. We have 150 leds each capable of running at 60mA which comes to a grand total of 9amps - Oooops, a shortfall of 3 amps. Actually it's no great hardship. More often then not, 2 thirds power will be more than sufficient for my low key mood lighting. I'll just have to make sure I have code in place to throttle the power if I inadvertently try to draw too much.   
+
+There is a whole bunch of other stuff crammed into the control box which I've skipped but things such as the ESP32 board, the SN74HCT245N stepper etc are all covered in my [previous project](https://github.com/Charles-Goodwin/esp32-fastled-webserver/wiki)
+
+And so onto the code.
+
+## Code
+Thankfully, I'm not trail blazing here. as pointed out by [Scott Marley](https://www.youtube.com/watch?v=9PEjvFkdpIE&t=401s), Cookie over at [WLED](https://github.com/Aircoookie/WLED/wiki) has done a sterling job at handling the digital mic capture and so I'll be looking to them for inspiration.
+
+
 
 
 
