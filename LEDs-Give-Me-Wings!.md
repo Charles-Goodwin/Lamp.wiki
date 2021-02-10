@@ -46,7 +46,26 @@ There is a whole bunch of other stuff crammed into the control box which I've sk
 And so onto the code.
 
 ## Code
-Thankfully, I'm not trail blazing here. as pointed out by [Scott Marley](https://www.youtube.com/watch?v=9PEjvFkdpIE&t=401s), Cookie over at [WLED](https://github.com/Aircoookie/WLED/wiki) has done a sterling job at handling the digital mic capture and so I'll be looking to them for inspiration.
+Thankfully, I'm not trail blazing here. As pointed out by [Scott Marley](https://www.youtube.com/watch?v=9PEjvFkdpIE&t=401s), [Andrew Tuline](https://github.com/atuline/FastLED-SoundReactive) forked Cookie's work over at [WLED](https://github.com/Aircoookie/WLED/wiki) and has done a sterling job at handling the digital mic capture and so I'll be looking to them for inspiration. 
+
+In fact, I'm quite looking forward to writing the code. I'll use what I learnt from my previous project and customise it accordingly. I'm pretty relaxed about the whole thing as I have a month to wait for the parts to arrive from China :-)
+
+### Coding considerations
+The shade is not strictly a cylinder shape as it bulges in the middle - perhaps I will need to alter the intensity of the light to accommodate for the expansion in the middle.
+I have designed the lamp so that the leds are arranged in five vertical columns running round the circumference of the tube. It shouldn't be too difficult to code an XY function to address the leds as rows(rings) and columns.
+Patterns that I think will work with this lamp:
+* Solid warm light
+* A warm light with a moderate breathing variation in brightness
+* Candle flame effect
+* Lava lamp effect
+* Plasma effect
+* light chasing effect showing off spiral arrangement
+* And a half dozen patterns reacting to music
+
+   
+
+
+
 
 
 
