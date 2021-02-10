@@ -35,7 +35,7 @@ The circuit diagram for the electronics inside the control box is provided below
 
 For a lamp, the circuitry looks a bit of an over kill but I'm looking to incorporate a mic so that I can get the lamp's leds to respond to sound. In the past I've used a max4466 mic courtesy of [Dave](https://www.youtube.com/watch?v=OStljy_sUVg&t=0s) who first introduced me to the wonders of audio spectrum analysis using Fast Fourier Transform (FFT). However [Scott Marley](https://www.youtube.com/watch?v=9PEjvFkdpIE&t=401s) has now drawn my attention to the INMP441 digital microphone which accounts for the extra wiring. I'm assured the extra effort is worth it but we'll just have to wait and see. 
 
-At this stage, I think I should mention how I intend to power the lamp. There are metal power cages out that promise to light up an entire village but we are trying to build something aesthetic so the block adaptor seems the better candidate
+At this stage, I think I should mention how I intend to power the lamp. There are metal power cages out there that promise to light up an entire village but we are trying to build something aesthetic so the block adaptor seems the better candidate
 
 ![Power](https://lh3.googleusercontent.com/pw/ACtC-3cg8C_8ripXsX_DxDYsja9R6OCKXR5UAertHhCJMFLJwsTvsWxezI3h0XQ-JZtrK1ByyHVPI3v3Yid0qYxKYuco-7ZO9QpNcewj5Ikl2zWhFQ1PpP_gr6uLLKY96JKha4aLnjYTY1SBAHu0xDBIhWvfAQ=w616-h248-no?authuser=0)
 
