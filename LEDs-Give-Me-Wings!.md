@@ -28,7 +28,7 @@ So we have a 150cm waste pipe held vertically in place with a shade made from fl
 
 And that pretty much covers the physical elements of the lamp. Lets move on to the electronics.
 
-The led strip has a three pin connector. I can use this to connect to a length of three core cable that runs from the lamp base to the led controller box. The box will have the power cable leading into it as well as the three core cable leading out to the lamp. The box already ha a hole for an 8mm led which I may simply use for the mic.
+The led strip has a three pin connector. I can use this to connect to a length of three core cable that runs from the lamp base to the led controller box. The box will have the power cable leading into it as well as the three core cable leading out to the lamp. The box already has a hole for an 8mm led which I may simply use for the mic.
 The circuit diagram for the electronics inside the control box is provided below:
 
 ![Circuit diagram](https://lh3.googleusercontent.com/pw/ACtC-3cgfE3ZX3jgK4m7hAlsZs_F2zLouMUTcMQIist_Urlh2XGVutMlH1hw-3qgfFAjk2s_20XOrINdSXK_L0AR-pm4U5SRSrns0vToyq3i-k5CiTWJGhiZnKU4sUkg9XDV0Gs5_Fr3K4aAtGMzduoznZjdng=w457-h651-no?authuser=0)
