@@ -20,7 +20,7 @@ So why the paper lantern style? Well, it's cheep for starters which is a bonus i
 
 The store in fact sells the lamp as two items so I just bought the shade and passed on buying the base and light fittings
 
-Instead, I plan to use a 50mm PVC waste pipe to run up through the centre (conveniently sold at the same store) to serve as the lamp base. This will provide a frame to stretch the shade to it's full length but more importantly it possesses special mathematical qualities for mounting the led strip.
+Instead, I plan to use a 50mm PVC waste pipe to run up through the centre (conveniently sold at the same store - go figure!) to serve as the lamp base. This will provide a frame to stretch the shade to it's full length but more importantly it possesses special mathematical qualities for mounting the led strip.
 
 If my calculations are correct I should be able to wind the 5m led strip around the pipe in a spiral fashion for 150cm of its length provided I allow the strip to advance along the pipe by 5cm for each rotation. And if my maths hold true, this will result in 5 beautifully aligned vertical columns of leds around the circumference with each column having 30 leds running the length of the pipe. On reflection, a 5cm gap for each led is a stretch but I'm hoping the rice paper will do it's job and effectively defuse the light - we'll just have to wait and see.
 
