@@ -24,14 +24,20 @@ Instead, I plan to use a 50mm PVC waste pipe to run up through the centre (conve
 
 If my calculations are correct I should be able to wind the 5m led strip around the pipe in a spiral fashion for 150cm of its length provided I allow the strip to advance along the pipe by 5cm for each rotation. And if my maths hold true, this will result in 5 beautifully aligned vertical columns of leds around the circumference with each column having 30 leds running the length of the pipe. On reflection, a 5cm gap for each led is a stretch but I'm hoping the rice paper will do it's job and effectively defuse the light - we'll just have to wait and see.
 
-So we have a 150cm waste pipe held vertically in place with a shade made from flimsy strips of wire and rice paper - Stability could be an issue. To address this, I'm looking to mount the waste pipe to a weighty wooden base. Not exactly sure what, we'll just have to see what comes to hand
+So I put my ideas out for peer review and a very good point was raised - Surely an SK6812 rather than WS2812b led strip would be more suitable. So I did some digging around and it turns out that for each led on an SK6812 led strip there are 4 elements - RGB and the extra one White(W). This has two major benefits:
+1. You get a much cleaner white as the led is dedicated to radiating white light.
+2. The strip uses less power using the dedicated white led rather than having to combine all three RGB elements to make white.
+
+This is quite important because if the lamp is to be left unattended it could very well be set to white 
+
+So we have a 150cm waste pipe held vertically in place with a shade made from flimsy strips of wire and rice paper - Stability could be an issue. To address this, I'm looking to mount the waste pipe to a weighty wooden base. Not exactly sure what, we'll just have to see what comes to hand.
 
 And that pretty much covers the physical elements of the lamp. Lets move on to the electronics.
 
 The led strip has a three pin connector. I can use this to connect to a length of three core cable that runs from the lamp base to the led controller box. The box will have the power cable leading into it as well as the three core cable leading out to the lamp. The box already has a hole for an 8mm led which I may simply use for the mic.
 The circuit diagram for the electronics inside the control box is provided below:
 
-![Circuit diagram](https://lh3.googleusercontent.com/pw/ACtC-3cgfE3ZX3jgK4m7hAlsZs_F2zLouMUTcMQIist_Urlh2XGVutMlH1hw-3qgfFAjk2s_20XOrINdSXK_L0AR-pm4U5SRSrns0vToyq3i-k5CiTWJGhiZnKU4sUkg9XDV0Gs5_Fr3K4aAtGMzduoznZjdng=w457-h651-no?authuser=0)
+![Circuit diagram](https://lh3.googleusercontent.com/pw/ACtC-3cGZ_pLGcY4oe4aLa-dLS-c6u5ZEmHc1LT68OYGFWRnQKCZsc92_pYICIDBR8WD9b_2cMDe5u0ZvOtxkjfoVmcX2Ctgb5x2GHU7iv8V-pcU1OKKw1w7GhDHtsRHwf-RnFx5_SXPGgoU9HgkyMnRxVbqAw=w382-h639-no?authuser=0)
 
 For a lamp, the circuitry looks a bit of an over kill but I'm looking to incorporate a mic so that I can get the lamp's leds to respond to sound. In the past I've used a max4466 mic courtesy of [Dave](https://www.youtube.com/watch?v=OStljy_sUVg&t=0s) who first introduced me to the wonders of audio spectrum analysis using Fast Fourier Transform (FFT). However [Scott Marley](https://www.youtube.com/watch?v=9PEjvFkdpIE&t=401s) has now drawn my attention to the INMP441 digital microphone which accounts for the extra wiring. I'm assured the extra effort is worth it but we'll just have to wait and see. 
 
