@@ -28,9 +28,33 @@ So I put my ideas out for peer review and a very good point was raised - Surely 
 1. You get a much cleaner white as the led is dedicated to radiating white light.
 2. The strip uses less power using the dedicated white led rather than having to combine all three RGB elements to make white.
 
-This is quite important because if the lamp is to be left unattended it could very well be set to white 
+This is quite important because if the lamp is to be left unattended or left on for long periods it could very well be set to white. With WS2812 strip, this would mean running close to its max wattage, whereas the SK6812 would be less wattage for the same brightness. And of course less power means less heat which is inherently safer. 
 
-So we have a 150cm waste pipe held vertically in place with a shade made from flimsy strips of wire and rice paper - Stability could be an issue. To address this, I'm looking to mount the waste pipe to a weighty wooden base. Not exactly sure what, we'll just have to see what comes to hand.
+So how much less power are we talking about. Thankfully, [Edgar](https://wiki.logre.eu/index.php/%C3%89clairage_%C3%A0_base_de_ruban_%C3%A0_LEDs_SK6812-RGBW/en) has done all the heavy lifting and has come up with a formula:
+![SK6812 Ampage](https://lh3.googleusercontent.com/pw/ACtC-3fl6qO3QjpdWYyxNFinc1NRLctzXvidC5LckLPw8XeIG0Gm8dMhXXBIATc2KbbNfWlcg7nMjr4xFtTFixuJ2HwsHF0S9AhzfIxJTQlkomPQcyzJqX7772E0m70grqgq86m0e7VtFyqv3fF-VVDZUBMAYw=w532-h57-no?authuser=0)
+
+Plugging the numbers in for just white we have:
+
+I = 150 x (0.72 + 14.8)
+
+I = 2328mA or just under 2.5amps
+
+That's amazing!
+
+In fact if we were to ramp up every element to max we would get:
+
+I = 150 x (0.72 + 7.4(1 + 1 + 1) + 14.8)
+
+I = 5658mA or just under 6 amps
+
+Wow, the next generation has really improved its efficiency!
+And of course less power means less heat, which in turn means safer :-)
+
+Finally, there is the matter of the IP rating - basically, how resistant the strip is to water. 
+
+IP30 and the leds are pratically naked, 67 there 
+
+On the subject of safety, we have a 150cm waste pipe held vertically in place with a shade made from flimsy strips of wire and rice paper - Stability could be an issue. To address this, I'm looking to mount the waste pipe to a weighty wooden base. Not exactly sure what, we'll just have to see what comes to hand.
 
 And that pretty much covers the physical elements of the lamp. Lets move on to the electronics.
 
