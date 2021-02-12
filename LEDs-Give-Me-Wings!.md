@@ -55,8 +55,9 @@ Wow, the next generation has really improved its efficiency!
 And of course less power means less heat, which in turn means safer :-)
 Finally, the SK6812 strips come in three different whites
 * Warm white
-* Natural Light
+* Natural White
 * Cold White
+
 I reckon the warm white is best suited for my purposes.
 
 No wait, one further last thing on leds; there is the matter of the IP rating - basically, how resistant the strip is to water. 
