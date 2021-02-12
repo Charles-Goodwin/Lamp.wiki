@@ -24,7 +24,10 @@ Instead, I plan to use a 50mm PVC waste pipe to run up through the centre (conve
 
 If my calculations are correct I should be able to wind the 5m led strip around the pipe in a spiral fashion for 150cm of its length provided I allow the strip to advance along the pipe by 5cm for each rotation. And if my maths hold true, this will result in 5 beautifully aligned vertical columns of leds around the circumference with each column having 30 leds running the length of the pipe. On reflection, a 5cm gap for each led is a stretch but I'm hoping the rice paper will do it's job and effectively defuse the light - we'll just have to wait and see.
 
-So I put my ideas out for peer review and a very good point was raised - Surely an SK6812 rather than WS2812b led strip would be more suitable. So I did some digging around and it turns out that for each led on an SK6812 led strip there are 4 elements - RGB and the extra one White(W). This has two major benefits:
+So I put my ideas out for peer review and a very good point was raised by [u/Johnny5canuck](https://www.reddit.com/r/FastLED/comments/lhiqpc/building_a_lamp_seems_to_be_a_right_of_passage_in/gmxrqzu/?context=3) - Surely an SK6812 rather than WS2812b led strip would be more suitable. 
+
+![led strip](https://lh3.googleusercontent.com/pw/ACtC-3dGEcvWkV44AarB4ekKo2Can1jyar4behp5rul9bz8HoYI9aqIrChkLc6xd0uB3jBLeg22S-8xjX0exVE8xszfV2Uy-XHXB6hEV-ahWEq2CjM5EoIC8Ope_0LfFlr51vVrqKrEKncevmzaHy7kdrRIK8Q=w586-h449-no?authuser=0)
+So I did some digging around and it turns out that for each led on an SK6812 led strip there are 4 elements - RGB and the extra one White(W). This has two major benefits:
 1. You get a much cleaner white as the led is dedicated to radiating white light.
 2. The strip uses less power using the dedicated white led rather than having to combine all three RGB elements to make white.
 
@@ -49,10 +52,20 @@ I = 5658mA or just under 6 amps
 
 Wow, the next generation has really improved its efficiency!
 And of course less power means less heat, which in turn means safer :-)
+Finally, the SK6812 strips come in three different whites
+* Warm white
+* Natural Light
+* Cold White
+I reckon the warm white is best suited for my purposes.
 
-Finally, there is the matter of the IP rating - basically, how resistant the strip is to water. 
+No wait, one further last thing on leds; there is the matter of the IP rating - basically, how resistant the strip is to water. 
 
-IP30 and the leds are pratically naked, 67 there 
+* IP30 and the leds are practically naked
+* IP65 provides a coating of silicon on the face of the leds and 
+* IP67 means the strip is entirely shrouded in a silicone sheathe 
+
+Personally, I've found the silicone shrouding difficult to work with and hard to adhere to anything!
+So I think I'll go for the IP65 rating.
 
 On the subject of safety, we have a 150cm waste pipe held vertically in place with a shade made from flimsy strips of wire and rice paper - Stability could be an issue. To address this, I'm looking to mount the waste pipe to a weighty wooden base. Not exactly sure what, we'll just have to see what comes to hand.
 
@@ -70,6 +83,8 @@ At this stage, I think I should mention how I intend to power the lamp. There ar
 ![Power](https://lh3.googleusercontent.com/pw/ACtC-3cg8C_8ripXsX_DxDYsja9R6OCKXR5UAertHhCJMFLJwsTvsWxezI3h0XQ-JZtrK1ByyHVPI3v3Yid0qYxKYuco-7ZO9QpNcewj5Ikl2zWhFQ1PpP_gr6uLLKY96JKha4aLnjYTY1SBAHu0xDBIhWvfAQ=w616-h248-no?authuser=0)
 
 I've gone for a 5v 6amp output which seems to be the highest power for an adaptor of this style. So lets see if it is enough. We have 150 leds each capable of running at 60mA which comes to a grand total of 9amps - Oooops, a shortfall of 3 amps. Actually it's no great hardship. More often then not, 2 thirds power will be more than sufficient for my low key mood lighting. I'll just have to make sure I have code in place to throttle the power if I inadvertently try to draw too much.   
+
+STOP PRESS: I'm changing from WS2812b leds to SK6812 leds. The conservative power consumption and the cleaner rendering of white light to me justifies the extra cost :-)
 
 There is a whole bunch of other stuff crammed into the control box which I've skipped but things such as the ESP32 board, the SN74HCT245N stepper etc are all covered in my [previous project](https://github.com/Charles-Goodwin/esp32-fastled-webserver/wiki)
 
