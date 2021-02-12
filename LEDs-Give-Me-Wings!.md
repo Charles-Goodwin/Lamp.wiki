@@ -27,6 +27,7 @@ If my calculations are correct I should be able to wind the 5m led strip around 
 So I put my ideas out for peer review and a very good point was raised by [u/Johnny5canuck](https://www.reddit.com/r/FastLED/comments/lhiqpc/building_a_lamp_seems_to_be_a_right_of_passage_in/gmxrqzu/?context=3) - Surely an SK6812 rather than WS2812b led strip would be more suitable. 
 
 ![led strip](https://lh3.googleusercontent.com/pw/ACtC-3dGEcvWkV44AarB4ekKo2Can1jyar4behp5rul9bz8HoYI9aqIrChkLc6xd0uB3jBLeg22S-8xjX0exVE8xszfV2Uy-XHXB6hEV-ahWEq2CjM5EoIC8Ope_0LfFlr51vVrqKrEKncevmzaHy7kdrRIK8Q=w586-h449-no?authuser=0)
+
 So I did some digging around and it turns out that for each led on an SK6812 led strip there are 4 elements - RGB and the extra one White(W). This has two major benefits:
 1. You get a much cleaner white as the led is dedicated to radiating white light.
 2. The strip uses less power using the dedicated white led rather than having to combine all three RGB elements to make white.
