@@ -71,6 +71,15 @@ So I think I'll go for the IP65 rating.
 
 On the subject of safety, we have a 150cm waste pipe held vertically in place with a shade made from flimsy strips of wire and rice paper - Stability could be an issue. To address this, I'm looking to mount the waste pipe to a weighty wooden base. Not exactly sure what, we'll just have to see what comes to hand.
 
+Hey, this should do nicely:
+
+![Log](https://lh3.googleusercontent.com/pw/ACtC-3eOFKdotMPrlXMp22THvGiTTQvVtFw8QHY2SDdT1Yp0e_xAOhxs08efumvqq5YrU-Amb9x3szLMgVtSZm9dN4oKUoIcEf3ZFgE0K3-zt4mgT2xa8Iqek-FBDhIxeeZLl1e4FjoAxq-KY-tCnw3yh95DaQ=w288-h366-no?authuser=0)
+
+And after a bit of grunt work, I've got myself a base:
+
+![log slice](https://lh3.googleusercontent.com/pw/ACtC-3c_D1jrSS71ZYhrWPZ_oFSxQFVSulaF4CvRqqoMy7RDVojDH5QxoRdsBXbjBmNxdKDOIQBPC9KN075l3_kXLVKuso37Zzhqa17dJgqwyGtEzLoK-EZuGkse4IVJEv84FXcyV622yxw2NYoZIcinLGFsqQ=w360-h358-no?authuser=0)
+
+
 And that pretty much covers the physical elements of the lamp. Lets move on to the electronics.
 
 The led strip has a three pin connector. I can use this to connect to a length of three core cable that runs from the lamp base to the led controller box. The box will have the power cable leading into it as well as the three core cable leading out to the lamp. The box already has a hole for an 8mm led which I may simply use for the mic.
