@@ -1,4 +1,4 @@
-You start off with this great vision in your mind and then reality steps in.
+You start off with this great vision in your mind and then reality steps in and tramples all over it!
 
 First off, the rice paper shade was not as advertised. Rather than the grand 1.6 meter height it was more like 1.3 meters. Shouldn't be a problem I hear you say but it did in fact put me in a quandary. Do I still insist on having the LEDs wound in such a way so that the LEDs are perfectly aligned in vertical columns and end up chopping off a fair number of LEDs in the process or do I make a tighter spiral and use up the whole 5m LED strip. One appealed to my sense of order, the other to my reluctance to waste stuff.
 In the end I went for the latter and thank goodness I did. It means the LEDs are more densely packed (3.5cm rather than 5cm between windings) and the gentle spiral nature of the led columns give it a more organic feel.
