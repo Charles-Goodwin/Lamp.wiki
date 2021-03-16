@@ -5,7 +5,13 @@ In the end I went for the latter and thank goodness I did. It means the LEDs are
 
 One of my firsts on this project was placing the electronic components on a perf board and fitting it within a box. The amount of planning and organisation required to place everything on the board and fitting it within the box was way more than I expected. It can get so dam fiddly! I also needed to cut some fresh openings in the box for the led cable and the power barrel connector. I also had to make an opening for the mic as it proved too cramped to mount it at the standard led aperture that came with the box. The cramped space was also exacerbated by my paranoia to ensure the ESP32 built-in antenna didn't suffer from any interference from stray wires. 
 
-Another first was soldering in earnest. OMG - I had this beautiful idea of having shinny neat solder joints, the reality was a little different! My attempt to form a solder bridge ended up being a dull oversized blob! On the plus side, I'm now quite proficient with the solder sucker.The result is a rather scorched perf board but the situation was recovered with some air wire connections. Next time I'll solder bare wire to the underside to make the bridges. The mic which required me to solder its pins was not so lucky - I managed to transform it into a scorched resin mess. Thankfully they came as a pack of 4. 
+Another first was soldering in earnest. OMG - I had this beautiful idea of having shinny neat solder joints, the reality was a little different! My attempt to form a solder bridge ended up being a dull oversized blob! On the plus side, I'm now quite proficient with the solder sucker.The result is a rather scorched perf board but the situation was recovered with some air wire connections. Next time I'll solder bare wire to the underside to make the bridges. The mic which required me to solder its pins was not so lucky - I managed to transform it into a scorched resin mess. Thankfully they came as a pack of 4 and as I gained more experience my work improved
 
-I was also very concerned I'd oveheat the stepper microchip when soldering the connections.  NNo-one wwas more relieved when the LEDs finally flickered oon. The finished result is not pretty, but the basic led control works fine. I've yet to test whether the mic works.
+I was also very concerned I'd over-heat the stepper microchip when soldering the connections.  No-one was more relieved than me when the LEDs finally flickered on. 
+
+One piece of kit I found very useful during this whole process was the multimeter. It was excellent at spotting shorts and brocken connections. It also proved very useful at checking the polarity of the barrel connector terminals.
+
+The finished result is not pretty, but the basic led control works fine and it all fits in! 
+
+I've yet to test whether the mic works.
 
