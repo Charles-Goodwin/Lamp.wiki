@@ -13,5 +13,23 @@ One piece of kit I found very useful during this whole process was the multimete
 
 The finished result is not pretty, but the basic led control works fine and it all fits in! 
 
-I've yet to test whether the mic works.
+OK, I've assembled it all together and fired up the lamp with a few of my favourite patterns - Pacifica, fire, lava and a new one, warm white. The last one simply added to test out how the dedicated white led looked. 
+
+V0.1 Observations.
+Stability
+I was very impressed with how stable the structure was. I'm even contemplating doing away with the wooden base altogether. This is an option because the rice paper shade comes with very sturdy legs for it to stands on - basically how it was originally meant to stand in the first place
+
+Heat
+Even after hammering the lamp with prolonged periods of white light, it all seemed to remain quite cool.
+The warmest component being the transformer but no warmer than the transformer I have for my desktop. The valid lesson being, I didn't need to worry about the rice paper. If there's going to be any fire, it is more than likely to eminate from an over worked transformer. So all good there.
+
+Defusion.
+On the plus side I was very impressed that the lamp was evenly lit and had no dead spots.
+
+However, the paper was not thick enough to entirely mask the laser pricks of light eminating from the LEDs.
+
+
+
+
+The first thing that stick me was the lamp
 
