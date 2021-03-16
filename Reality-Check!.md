@@ -1,0 +1,9 @@
+You start off with this great vision in your mind and then reality steps in.
+
+First off, the rice paper shade was not as advertised. Rather than the grand 1.6 meter height it was more like 1.3 meters. Shouldn't be a problem I hear you say but it did in fact put me in a quandary. Do I still insist on having the LEDs wound in such a way so that the LEDs are perfectly aligned in vertical columns and end up chopping off a fair number of LEDs in the process or do I make a tighter spiral and use up the whole 5m LED strip. One appealed to my sense of order, the other to my reluctance to waste stuff.
+In the end I went for the latter and thank goodness I did. It means the LEDs are more densely packed (3.5cm rather than 5cm between windings) and the gentle spiral nature of the led columns give it a more organic feel.
+
+One of my firsts on this project was placing the electronic components on a perf board and fitting it within a box. The amount of planning and organisation required to place everything on the board and fitting it within the box was way more than I expected. It can get so dam fiddly!
+
+Another first was soldering in earnest. OMG - I had this beautiful idea of having shinny neat solder joints, the reality was a little different! My attempt to form a solder bridge ended up being a dull oversized blob! On the plus side, I'm now quite proficient with the solder sucker. The result is a rather scorched perf board but the situation was recovered with some air wire connections. Next time I'll solder wire to make the bridges. 
+
