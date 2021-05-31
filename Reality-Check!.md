@@ -24,12 +24,14 @@ Even after hammering the lamp with prolonged periods of white light, it all seem
 The warmest component being the transformer but no warmer than the transformer I have for my desktop. The valid lesson being, I didn't need to worry about the rice paper. If there's going to be any fire, it is more than likely to eminate from an over worked transformer. So all good there.
 
 Defusion.
+
 On the plus side I was very impressed that the lamp was evenly lit and had no dead spots.
 
-However, the paper was not thick enough to entirely mask the laser pricks of light eminating from the LEDs.
+However, the paper was not thick enough to entirely mask the laser pricks of light eminating from the LEDs. 'They will have to go' I thought but it's not that straight forward. The more defusion, the less resolution. So some patterns worked well with high defusion whilst others worked better with a higher definition.
+Eg Pacifica with high defusion was just blue with any variation hard to distinguish. Whilst with just the rice paper, the waves were obvious with the LEDs giving a hint of sparkle. Conversely, the lava pattern worked well with high defusion. So if I'm going to insist on having various patterns, the defusion will somewhat always be a compromise.
 
 
 
 
-The first thing that stick me was the lamp
+
 
